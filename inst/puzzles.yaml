@@ -75,3 +75,11 @@
   credits: Adapted from the Dotaro Font project's Latin capital letter F glyph (U+0046)
   segments:
     - [3, 9, 29, 28, 18, 15, 45, 47, 57, 55, 85, 86, 96, 93, 83, 84, 14, 13, 3]
+- label: snow_shovel
+  credits: ~
+  segments:
+    - [3, 7, 17, 26, 56, 58, 99, 91, 52, 54, 24, 13, 3]
+    - [14, 16, 25, 14]
+    - [73, 93]
+    - [75, 95]
+    - [77, 97]
